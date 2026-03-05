@@ -1,0 +1,20 @@
+Business Rule proqramlasdirma ve sistem dizayninda cox vacib anlayisdir. Business Rule dedikde sistemin daxilinde olan qaydalar,
+mehdudiyyetler ve sertler nezerde tutulur. Bu qaydalar biznes proseslerinin duzgun ishlemesini temin edir.
+Yeni sistemde hansisa emeliyyatin ne vaxt, nece ve hansi sertlerle icra olunacagini mueyyen eden mentiqi qaydalar Business Rule adlanir.
+
+Meselen, bir online magazada istifadeci qeydiyyatdan kecmek isteyirse, sistem ona deyir ki email mutleq unikal olmalidir,
+password minimum muayyen sayda simvoldan ibaret olmalidir ve ya istifadeci emailini tesdiq etmeden login ola bilmez.
+Bu kimi qaydalar Business Rule sayilir. Yeni bunlar proqramin daxilinde biznesin teleb etdiyi mentiqi sertlerdir.
+
+Business Rule-lerin esas meqsedi sistemin biznes teleblerine uygun islemesini temin etmekdir.
+Eger bu qaydalar olmasa sistemde qarisiqliq yarana biler. Meselen eyni email ile bir nece istifadeci yarana biler,
+sifarisler yanlis hesablanar ve ya sistemde icaze verilmemeli emeliyyatlar bas vere biler. Ona gore Business Rule proqramda nezaret mexanizmi
+kimi isleyir.
+
+Proqramlasdirma zamani Business Rule adeten Service layerde ve ya Business layerde yazilir. Cunki bu qaydalar database ve ya controller deyil,
+esas biznes mentiqine aiddir. Meselen bir sistemde deyile biler ki sifarisin meblegi 0-dan boyuk olmalidir,
+anbarinda olmayan mehsul satila bilmez ve ya istifadeci aktiv deyildirse sifaris vere bilmez. Bunlarin hamisi Business Rule hesab olunur.
+
+Netice olaraq demek olar ki Business Rule proqramin biznes mentiqini qoruyan qaydalardir. Bu qaydalar sistemde duzgunluk, nezaret ve
+stabillik yaradir. Business Rule olmasa proqram sadece texniki olaraq isleyer, amma biznes teleblerini tam qarsilaya bilmez.
+Ona gore muasir proqramlasdirma sistemlerinde Business Rule cox vacib rol oynayir.
